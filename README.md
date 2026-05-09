@@ -9,9 +9,9 @@ Check out our showcase video
 
 ## Preview
 
-<img src="https://raw.githubusercontent.com/125K/PwrDeauther/master/img/1.png">
+<img src="https://raw.githubusercontent.com/Sunil56224972/PwrDeauthor00/main/img/1.png">
 
-<img src="https://raw.githubusercontent.com/125K/PwrDeauther/master/img/2.png">
+<img src="https://raw.githubusercontent.com/Sunil56224972/PwrDeauthor00/main/img/2.png">
 
 If you've found this project helpful and wish to support its development, you can donate:
 
@@ -31,7 +31,7 @@ Certain Intel® hardware, particularly Centrino, may encounter issues due to the
 `MDK3 uses the drivers and Injection routines from this project and its predecessor. Thus, all drivers listed there should work with MDK3. (Some special hardware, like Intel Centrino (ipw2200) is NOT supported since they can only inject data, and no management information!)`
 
 ## Instalation
-  1. Download the files `git clone https://github.com/125K/PwrDeauther.git`
+  1. Download the files `git clone https://github.com/Sunil56224972/PwrDeauthor00.git`
 
   2. Dependency installation
 
@@ -41,7 +41,7 @@ Certain Intel® hardware, particularly Centrino, may encounter issues due to the
 
   3. Run the script `sudo chmod +x PwrDeauther.sh` and `sudo PwrDeauther.sh`
   
-Special thanks to <a href="https://github.com/digmorepaka">@digmorepaka</a>.
+Special thanks to <a href="https://github.com/Sunil56224972">@Sunil56224972</a>.
 
 ## Related links
 Wi-Fi deauthentication attack: https://en.wikipedia.org/wiki/Wi-Fi_deauthentication_attack
