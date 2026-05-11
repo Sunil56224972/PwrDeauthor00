@@ -1,12 +1,6 @@
 # PwrDeauther (V. 2.0)
 PwrDeauther is an automatic deauthentication script that uses MDK3. MDK3 offers greater power than Aireplay. This script empowers users to deauthenticate either a specific SSID (Option 1) or an entire channel (Option 2).
 
-## Showcase video
-
-Check out our showcase video
-
-<a href="https://youtu.be/ZiujaDVpdEk"><img src="https://i.imgur.com/f82biKP.png"></a>
-
 ## Preview
 
 <img src="https://raw.githubusercontent.com/Sunil56224972/PwrDeauthor00/main/img/1.png">
